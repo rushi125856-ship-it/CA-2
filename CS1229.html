@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Legacy of Legends</title>
+
+<style>
+body {
+    font-family: Arial;
+}
+
+.card {
+    border: 1px solid black;
+    margin: 10px;
+    padding: 10px;
+}
+
+img {
+    width: 120px;
+}
+
+input, textarea {
+    display: block;
+    margin: 10px 0;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Legacy of Legends</h1>
+
+<!-- Profiles -->
+
+<div class="card">
+    <h2>Subhash Chandra Bose</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Subhas_Chandra_Bose_NRB.jpg">
+    <p>Freedom fighter and leader of INA.</p>
+</div>
+
+<div class="card">
+    <h2>Bhagat Singh</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Bhagat_Singh_1929.jpg">
+    <p>Revolutionary freedom fighter.</p>
+</div>
+
+<div class="card">
+    <h2>Chhatrapati Shivaji Maharaj</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Chhatrapati_Shivaji_Maharaj.jpg">
+    <p>Founder of the Maratha Empire and great warrior.</p>
+</div>
+
+<div class="card">
+    <h2>Milkha Singh</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Milkha_Singh_at_an_event.jpg">
+    <p>Known as the Flying Sikh, famous athlete of India.</p>
+</div>
+
+<div class="card">
+    <h2>Nelson Mandela</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Nelson_Mandela_1994.jpg">
+    <p>Leader against apartheid and former President of South Africa.</p>
+</div>
+
+<hr>
+
+<!-- Contact Section -->
+
+<h2>Contact Us</h2>
+
+<form onsubmit="return checkForm()">
+    Name: <input type="text" id="name">
+    Email: <input type="email" id="email">
+    Message: <textarea id="msg"></textarea>
+
+    <input type="submit" value="Submit">
+</form>
+
+<script>
+function checkForm() {
+    var name = document.getElementById("name").value;
+    var email = document.getElementById("email").value;
+
+    if (name == "" || email == "") {
+        alert("Please fill all fields");
+        return false;
+    }
+
+    alert("Form submitted successfully");
+    return true;
+}
+</script>
+
+</body>
+</html>
